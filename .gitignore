@@ -1,0 +1,11 @@
+.DS_Store
+**/build/
+**/managed_components/
+**/sdkconfig
+**/sdkconfig.old
+**/.idea/
+**/.vscode/
+backups/
+**/dist/
+**/sdkconfig.previous
+.code-review-graph/
