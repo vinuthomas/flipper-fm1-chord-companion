@@ -6,6 +6,10 @@ FM-1 firmware that supports USB MIDI host mode, including Shrub and InfeKt-FM1.
 This is an independent project and is not affiliated with Flipper Devices,
 M-VAVE, Shrub or InfeKt-FM1.
 
+![Illustration of a Flipper Zero displaying the FM-1 Chords app and its controls](docs/images/flipper-chord-companion-illustration.png)
+
+*Illustrative mock-up of the app screen, not a device screenshot.*
+
 ## Status
 
 The single-note prototype was tested with Logic Pro and with the FM-1 in Shrub
