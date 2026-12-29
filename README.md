@@ -10,6 +10,10 @@ M-VAVE, Shrub or InfeKt-FM1.
 
 *Illustrative mock-up of the app screen, not a device screenshot.*
 
+![FM-1 connected to a Flipper Zero running FM-1 Chords through the Wi-Fi Developer Board](docs/images/fm1-flipper-setup.jpg)
+
+*The chord player running with an FM-1 and the Wi-Fi Developer Board.*
+
 ## Status
 
 The single-note prototype was tested with Logic Pro and with the FM-1 in Shrub
